@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4.1 - 2026-11-29
+* Fix MCP server policy being created before the backends and named values it references.
+
 ## v1.4.0 - 2026-11-29
 * Add support for Azure API Management MCP servers (`type: "mcp"` in `apiInformation.json`), including tools, policy and product binding. Uses the `azapi` provider, which is now a required provider (`>= 2.14`).
 * Add `mcp_tool_information_filename` variable and `mcp_servers` and `mcp_tools` outputs.

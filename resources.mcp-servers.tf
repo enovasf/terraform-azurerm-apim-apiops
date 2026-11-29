@@ -127,6 +127,12 @@ resource "azapi_resource" "mcp_server_policy" {
       value = try(file("${local.apis_path}/${each.key}/${local.mcp_policy_file}"), file("${local.apis_path}/${each.key}/${local.mcp_policy_fallback_file}"))
     }
   }
+
+  # The policy may reference backends (set-backend-service) and named values, and API Management validates these when the policy is saved
+  depends_on = [
+    azurerm_api_management_backend.main,
+    azurerm_api_management_named_value.main
+  ]
 }
 
 # Add MCP server(s) to product
