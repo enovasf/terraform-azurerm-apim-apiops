@@ -4,7 +4,7 @@ provider "azurerm" {
 
 module "apiops" {
   source  = "robertbrandso/apim-apiops/azurerm"
-  version = "1.2.0"
+  version = "1.3.0"
 
   # API Management
   api_management_name                = "apim-example-prod"

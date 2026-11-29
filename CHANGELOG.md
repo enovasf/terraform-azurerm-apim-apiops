@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.3.0 - 2026-11-29
+* Update minimum versions to latest minor: Terraform `>= 1.17.0`, `azurerm` `>= 5.15` and `azuread` `>= 3.10`.
+
 ## v1.2.4 - 2026-01-20
 * Simplify exported outputs to improve structure and clarity.
 
