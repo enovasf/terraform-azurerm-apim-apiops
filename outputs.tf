@@ -31,6 +31,19 @@ output "backends" {
   }
 }
 
+output "mcp_servers" {
+  description = "The MCP servers created."
+  value = {
+    for key, mcp_server in azapi_resource.mcp_server :
+    mcp_server.name => mcp_server
+  }
+}
+
+output "mcp_tools" {
+  description = "The MCP tools created."
+  value       = azapi_resource.mcp_tool
+}
+
 output "named_values" {
   description = "The Named Values created."
   value = {

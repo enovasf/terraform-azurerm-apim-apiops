@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.0 - 2026-11-29
+* Add support for Azure API Management MCP servers (`type: "mcp"` in `apiInformation.json`), including tools, policy and product binding. Uses the `azapi` provider, which is now a required provider (`>= 2.14`).
+* Add `mcp_tool_information_filename` variable and `mcp_servers` and `mcp_tools` outputs.
+
+## v1.3.0 - 2026-11-29
+* Update minimum versions to latest minor: Terraform `>= 1.17.0`, `azurerm` `>= 5.15` and `azuread` `>= 3.10`.
+
 ## v1.2.4 - 2026-01-20
 * Simplify exported outputs to improve structure and clarity.
 

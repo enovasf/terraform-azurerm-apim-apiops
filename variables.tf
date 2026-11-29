@@ -101,6 +101,13 @@ variable "groups_information_filename" {
   default     = "groupsInformation.json"
 }
 
+## mcp-servers
+variable "mcp_tool_information_filename" {
+  description = "(Optional) Filename for the MCP tool configuration file."
+  type        = string
+  default     = "toolInformation.json"
+}
+
 ## named-values
 variable "named_value_information_filename" {
   description = "(Optional) Filename for the named value configuration file."
