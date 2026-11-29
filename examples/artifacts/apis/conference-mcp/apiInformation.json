@@ -1,0 +1,9 @@
+{
+  "properties": {
+    "displayName": "Demo Conference MCP Server",
+    "description": "Exposes operations in the Demo Conference API as MCP tools.",
+    "path": "conference-mcp",
+    "type": "mcp",
+    "subscriptionRequired": false
+  }
+}

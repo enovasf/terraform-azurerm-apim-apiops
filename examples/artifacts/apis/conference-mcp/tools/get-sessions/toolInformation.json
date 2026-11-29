@@ -1,0 +1,7 @@
+{
+  "properties": {
+    "displayName": "get_sessions",
+    "description": "Retrieve all sessions at the conference.",
+    "operationId": "conference/GetSessions"
+  }
+}

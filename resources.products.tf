@@ -41,7 +41,8 @@ resource "azurerm_api_management_product_api" "main" {
   for_each = toset(flatten(
     [for directory in local.products :
       [for api in jsondecode(file("${local.products_path}/${directory}/${local.product_information_file}")).properties.apis :
-      "${directory}/${api}"] if
+        # MCP servers are added to the product in resources.mcp-servers.tf
+      "${directory}/${api}" if !contains(keys(local.mcp_servers), api)] if
       fileexists("${local.products_path}/${directory}/${local.product_information_file}") &&
       can(jsondecode(file("${local.products_path}/${directory}/${local.product_information_file}")).properties.apis)
   ]))
